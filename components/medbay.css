@@ -1,0 +1,104 @@
+.medbay header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #516143;
+  margin-bottom: 1cqw;
+  padding-bottom: 0.8cqw;
+}
+.medbay .glass h1 {
+  margin: 0;
+  border: none;
+  padding: 0;
+  gap: 1cqw;
+}
+.medbay h1::before {
+  content: '';
+  width: 0.77em;
+  height: 0.77em;
+  background: #e4a178;
+  clip-path: polygon(33% 0,67% 0,67% 33%,100% 33%,100% 67%,67% 67%,67% 100%,33% 100%,33% 67%,0 67%,0 33%,33% 33%);
+}
+.medbay header a {
+  font-size: 0.9em;
+  text-decoration: underline;
+  text-underline-offset: 0.17em;
+}
+.medbay .records {
+  height: 69%;
+  grid-template-columns: minmax(0, 69%) 31%;
+}
+.medbay .ward {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  min-height: 0;
+  padding-right: 1.5cqw;
+}
+.medbay h2 {
+  margin: 0 0 0.36cqw;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #e6ba86;
+  font: inherit;
+}
+.medbay h2 span {
+  color: #95a881;
+}
+.medbay .records aside {
+  align-self: center;
+  border-left: 1px solid #455739;
+}
+.medbay .trace {
+  overflow: hidden;
+  height: 6.4cqw;
+  margin-top: 0.5cqw;
+  border: 1px solid #2e4628;
+  background-color: #071009;
+  background-image: linear-gradient(#365c3459 1px, transparent 1px),
+    linear-gradient(90deg, #365c3459 1px, transparent 1px);
+  background-size: 1.25cqw 1.25cqw;
+}
+.trace svg {
+  display: block;
+  width: 150%;
+  height: 100%;
+  fill: none;
+  stroke: #b7df88;
+  stroke-width: 1.5;
+  shape-rendering: crispEdges;
+  filter: drop-shadow(0 0 0.28cqw #9bd07388);
+}
+.medbay .keys {
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+}
+.medbay .key[aria-pressed=true] {
+  color: #e3fab6;
+  box-shadow: inset 0.45cqw 0 #b8d77e, inset -2px -3px #212219, 0 0 0 0.4cqw #0f140c;
+}
+.medbay .advance {
+  background: linear-gradient(#82543cbb, #4a2d24aa), url('/art/grain.svg');
+  color: #ffe3b2;
+}
+.medbay .glass [role=status] {
+  border-top: 1px solid #405637;
+  margin-top: 0.8cqw;
+  padding-top: 0.5cqw;
+  overflow-wrap: anywhere;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .machine:not(.still) .trace svg {
+    animation: sweep 1.7s steps(120) infinite;
+  }
+}
+@keyframes sweep {
+  to { transform: translateX(-33.333333%); }
+}
+@media (max-aspect-ratio: 1/1), (max-width: 720px) {
+  .medbay .records { height: 60cqw; grid-template-columns: minmax(0, 65%) 35%; }
+  .medbay .keys { grid-template-rows: 1fr; }
+  .medbay .keys .key { font-size: 4.65cqw; padding: 1cqw; }
+  .medbay .trace { height: 14cqw; background-size: 3cqw 3cqw; }
+  .medbay header { margin-bottom: 3cqw; padding-bottom: 2cqw; }
+  .medbay .glass [role=status] { margin-top: 2cqw; padding-top: 2cqw; }
+  .medbay .names button { min-height: 11cqw; }
+}

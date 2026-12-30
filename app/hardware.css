@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --ink: #d1d6ae;
+  --screen: #b6cca0;
+  --rust: #db9776;
+  --edge: #747451;
+}
+body,
+h1,
+p {
+  margin: 0;
+}
+body {
+  background: radial-gradient(ellipse, #151b15, #040807 80%);
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  font:
+    20px/1 'VT323',
+    monospace;
+  color: var(--ink);
+}
+button,
+a,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+button,
+select,
+a {
+  cursor: pointer;
+}
+button {
+  border: 0;
+  background: none;
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid #fffbd1;
+  outline-offset: 2px;
+  z-index: 3;
+}
+button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+button:not(:disabled):active,
+nav a:active {
+  translate: 0 2px;
+}
+h1,
+strong,
+b {
+  font-weight: 400;
+}
+h1 {
+  font-size: 1.26em;
+}
+.machine {
+  width: min(100%, 1536px, 174svh);
+  container-type: inline-size;
+  box-shadow: 0 0 3vw #010303;
+  border: 2px solid #252b20;
+  background: #050b09;
+  overflow: hidden;
+}
+.view {
+  height: 46.5cqw;
+  font-size: 2.08cqw;
+}
+section {
+  height: 100%;
+  position: relative;
+}
+footer,
+.readouts,
+.pantry form,
+.registry {
+  background-color: #303527;
+  background-image:
+    linear-gradient(110deg, #484c32aa, #11150e50), url('/art/grain.svg');
+  box-shadow:
+    inset 0 0 0 3px #15190f,
+    inset 0 0 0 5px #53573c,
+    inset 0 0 25px #0e100e;
+}
+footer,
+nav,
+.readouts,
+.saveRow,
+.choices {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+footer {
+  padding: 1.75cqw 2.8cqw;
+  height: 10cqw;
+  font-size: 2.2cqw;
+  gap: 3cqw;
+  border-top: 0.4cqw solid #090d08;
+}
+.stamp,
+.motion {
+  text-shadow: 0 0.15cqw #111;
+  color: #c3bf98;
+  text-transform: uppercase;
+  line-height: 0.95;
+}
+.stamp {
+  font-size: 1.14em;
+}
+.stamp small,
+.motion b {
+  display: block;
+  color: #9da183;
+  font-size: 0.74em;
+}
+.motion b {
+  color: #c6db96;
+}
+nav {
+  flex: 1;
+  gap: 1.6cqw;
+}
+.key,
+nav a {
+  position: relative;
+  text-transform: uppercase;
+  display: grid;
+  place-items: center;
+  flex: 1;
+  height: 4.7cqw;
+  background: linear-gradient(#585b42bb, #303321aa), url('/art/grain.svg');
+  box-shadow:
+    inset 2px 3px #818061,
+    inset -2px -3px #212219,
+    0 0 0 0.4cqw #0f140c,
+    0 0.65cqw 0.15cqw #171912;
+  border-radius: 0.2cqw;
+  color: #d4cca6;
+  text-shadow: 0 2px #151707;
+}
+nav a:hover,
+.key:not(:disabled):hover,
+.motion:hover {
+  filter: brightness(1.25);
+}
+nav [aria-current] {
+  background-color: #515735;
+  color: #f5f2c5;
+}
+nav a:before {
+  content: '';
+  position: absolute;
+  top: -1.1cqw;
+  width: 1.5cqw;
+  height: 0.52cqw;
+  background: #1f2415;
+  box-shadow: 0 0 0 2px #0e100c;
+}
+nav [aria-current]:before {
+  background: #c9ec85;
+  box-shadow:
+    0 0 0.85cqw #aeff53,
+    0 0 0 2px #15190f;
+}
+.failure {
+  padding: 4cqw;
+  line-height: 1.6;
+}
+.failure button {
+  border: 1px solid;
+}

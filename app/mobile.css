@@ -1,0 +1,142 @@
+@media (max-aspect-ratio: 1/1), (max-width: 720px) {
+  .machine {
+    width: 100%;
+  }
+  .view {
+    height: auto;
+    min-height: 64cqw;
+    font-size: 5.4cqw;
+  }
+  footer {
+    height: auto;
+    flex-wrap: wrap;
+    font-size: 5cqw;
+    padding: 4cqw;
+  }
+  .stamp small,
+  .motion b {
+    display: inline;
+    margin-left: 2cqw;
+  }
+  nav {
+    order: 3;
+    flex: 1 0 100%;
+    gap: 3cqw;
+    margin-top: 1.5cqw;
+  }
+  nav a,
+  .key {
+    height: 12cqw;
+  }
+  nav a:before {
+    height: 1.5cqw;
+    width: 4cqw;
+    top: -2cqw;
+  }
+  .readouts {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 5cqw;
+    gap: 4cqw;
+  }
+  .readouts h1,
+  .readouts a,
+  .saveRow,
+  .saveRow span {
+    font-size: 4.6cqw;
+  }
+  .readouts a {
+    height: 12cqw;
+    padding: 1.5cqw;
+    gap: 1.3cqw;
+  }
+  .pantry,
+  .registry {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+  .pantry form {
+    padding: 6cqw;
+  }
+  .shelf {
+    height: 43cqw;
+    background-size: 202% auto;
+    background-position: right 46%;
+    order: -1;
+  }
+  .lcd,
+  .glass {
+    font-size: 5.7cqw;
+    padding: 4cqw;
+  }
+  .quantity {
+    height: 13cqw;
+  }
+  .saveRow {
+    margin-top: 5cqw;
+  }
+  .registry {
+    padding: 5cqw;
+    background-image: url('/art/grain.svg');
+    background-size: auto;
+  }
+  .glass,
+  .keys {
+    position: relative;
+    inset: auto;
+  }
+  .glass {
+    height: 91cqw;
+    border-radius: 4cqw;
+  }
+  .glass label {
+    margin: 4cqw 0;
+  }
+  .glass input,
+  .glass select,
+  .choices button {
+    padding: 2cqw;
+  }
+  .keys {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 4cqw;
+    gap: 3cqw;
+  }
+  .keys .key,
+  .names button {
+    font-size: 5.5cqw;
+    min-height: 11cqw;
+  }
+  .photo,
+  .initial {
+    width: 23cqw;
+    height: 28cqw;
+  }
+  .names button {
+    padding: 0.75cqw;
+  }
+  .readouts b {
+    font-size: 1.3em;
+  }
+  .readouts a:has([data-large]) {
+    font-size: 4cqw;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+  }
+  .readouts a [data-large] {
+    font-size: 4.7cqw;
+  }
+  .glass {
+    height: auto;
+    min-height: 91cqw;
+  }
+  .records {
+    height: 58cqw;
+  }
+  .shelf .bulb {
+    display: none;
+  }
+}

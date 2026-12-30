@@ -1,0 +1,24 @@
+@import './hardware.css';
+@import './screens.css';
+@import './motion.css';
+@import './mobile.css';
+.entrance {
+  background-color: #060c09;
+  min-height: min(450px, 100svh);
+  display: grid;
+  align-items: center;
+  background: linear-gradient(90deg,#030907ee,transparent), url('/art/base.png') center 5% / max(100%, 131cqw) auto;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  padding: 5cqw;
+}
+.entrance form { max-width: 17em; line-height: 1.12; color: #e0e9c2; text-shadow: 0 2px 3px #000; }
+.entrance h1 { font-size: 2.45em; }
+.entrance p { margin: .5em 0; }
+.entrance small, .restore button { color: #ffba8d; }
+.entrance .key { width: 10em; font-size: 1em; height: 2.5em; margin: .4em 0; }
+.restore { position: absolute; top: .7em; right: .7em; display: flex; align-items: center;
+  gap: .6em; background: #070e0cf0; padding: .3em .6em; border: 1px solid #67654c;
+  font-size: max(16px, .84em); }
+.restore button { text-decoration: underline; }
+@media (max-width: 720px) { .entrance { min-height: 55svh; background-size: cover, auto 155%; } .restore { max-width: 95%; } }

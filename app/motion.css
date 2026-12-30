@@ -1,0 +1,82 @@
+/* All movement is cosmetic. Every action works with motion switched off. */
+@media (prefers-reduced-motion: no-preference) {
+  .machine:not(.still) .photo,
+  .machine:not(.still) .view {
+    animation: wake 0.27s ease-out;
+  }
+  .machine:not(.still) .bulb {
+    animation: light 7.4s infinite;
+  }
+  .machine:not(.still) .monitor {
+    animation: pulse 3s ease-in-out infinite alternate;
+  }
+  .machine:not(.still) .motes {
+    position: absolute;
+    inset: 0;
+    opacity: 0.45;
+    background:
+      radial-gradient(circle at 22% 43%, #c9b692 1px, transparent 2px),
+      radial-gradient(circle at 26% 52%, #cece9d 1px, transparent 2px),
+      radial-gradient(circle at 24% 54%, #b1aa8f 1px, transparent 2px),
+      radial-gradient(circle at 43% 69%, #a7c594 1px, transparent 2px);
+    animation: float 9s linear infinite;
+  }
+  .machine:not(.still) .slow {
+    animation-delay: -4.3s;
+    animation-duration: 12s;
+    left: -3%;
+  }
+  .key,
+  nav a,
+  .readouts a {
+    transition:
+      filter 0.15s,
+      translate 0.12s;
+  }
+}
+@keyframes wake {
+  from {
+    opacity: 0.45;
+    transform: translateY(0.3cqw);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes float {
+  0% {
+    opacity: 0;
+    transform: translateY(-4cqw);
+  }
+  35%,
+  55% {
+    opacity: 0.64;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(2cqw, 5cqw);
+  }
+}
+@keyframes light {
+  0%,
+  55%,
+  60%,
+  100% {
+    opacity: 0.96;
+  }
+  57% {
+    opacity: 0;
+  }
+  84% {
+    opacity: 0.53;
+  }
+}
+@keyframes pulse {
+  from {
+    opacity: 0.13;
+  }
+  to {
+    opacity: 1;
+  }
+}

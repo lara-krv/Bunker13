@@ -1,0 +1,338 @@
+/* Each illustration is framed through a viewport. Labels and controls are DOM. */
+.scene,
+.shelf,
+.photo,
+.glass:after {
+  image-rendering: pixelated;
+}
+.scene,
+.shelf {
+  position: relative;
+  overflow: hidden;
+}
+.scene {
+  height: 38.2cqw;
+  background: url('/art/base.png') center 18% / 100% auto no-repeat;
+}
+.scene i,
+.shelf i {
+  position: absolute;
+  pointer-events: none;
+}
+.bulb,
+.monitor {
+  background: radial-gradient(closest-side, #edd29650, transparent);
+  width: 14%;
+  aspect-ratio: 1;
+  left: 17%;
+  top: 26%;
+  mix-blend-mode: screen;
+}
+.monitor {
+  left: 40%;
+  top: 50%;
+  width: 8%;
+  background: radial-gradient(closest-side, #9dfd5740, transparent);
+}
+.readouts {
+  gap: 1.65cqw;
+  height: 8.3cqw;
+  padding: 1.8cqw 2.8cqw;
+  text-transform: uppercase;
+}
+.readouts h1 {
+  font-size: 2.1cqw;
+  color: #c6dda1;
+  min-width: 16%;
+}
+.readouts h1 small {
+  font-size: 0.77em;
+  display: block;
+  color: #cccaa8;
+}
+.readouts .alarm {
+  color: #ffc19b;
+}
+.readouts a,
+.lcd {
+  background:
+    linear-gradient(105deg, #899e60, #768951),
+    repeating-linear-gradient(#fff1 0 1px, #0002 1px 3px);
+  background-blend-mode: multiply;
+  box-shadow:
+    0 0 0 0.5cqw #1b2214,
+    0 0.65cqw #626746,
+    inset 0 0 1.4cqw #273110;
+  color: #111a0b;
+}
+.readouts a {
+  display: flex;
+  align-items: center;
+  gap: 0.65cqw;
+  flex: 1;
+  height: 4.2cqw;
+  padding: 0 1cqw;
+  font-size: 2cqw;
+}
+.readouts a:hover {
+  filter: brightness(1.25);
+}
+.readouts b {
+  font-size: 1.36em;
+  margin-left: auto;
+}
+.readouts a small {
+  font-size: 0.81em;
+  border-left: 1px solid;
+  padding-left: 0.6cqw;
+}
+.pantry,
+.registry {
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+.pantry form {
+  padding: 4cqw 3cqw 2cqw;
+}
+.lcd {
+  padding: 2cqw 2.2cqw;
+  font-size: 2.55cqw;
+  text-transform: uppercase;
+}
+.lcd h1,
+.glass h1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid;
+  padding-bottom: 1cqw;
+  margin-bottom: 1cqw;
+}
+h1 span {
+  font-size: 0.75em;
+}
+.quantity {
+  display: grid;
+  grid-template-columns: 1fr 12% 27% 12%;
+  align-items: center;
+  height: 6.6cqw;
+}
+.quantity input {
+  min-width: 0;
+  background: #34451624;
+  border: none;
+  text-align: center;
+  appearance: textfield;
+  font-size: 1.23em;
+  padding: 0.35cqw;
+}
+.quantity input::-webkit-inner-spin-button,
+.quantity input::-webkit-outer-spin-button {
+  appearance: none;
+}
+.quantity button {
+  font-size: 1.24em;
+  padding: 0;
+}
+.quantity button:not(:disabled):hover,
+.quantity button:focus-visible {
+  background: #182012;
+  color: #c8cd95;
+}
+.lcd output {
+  display: block;
+  border-top: 2px dashed;
+  text-align: center;
+  margin-top: 1cqw;
+  padding-top: 1cqw;
+}
+.saveRow {
+  gap: 1.2cqw;
+  margin-top: 3.5cqw;
+  font-size: 2.2cqw;
+}
+.saveRow span {
+  font-size: 1.9cqw;
+  text-align: center;
+  background: #171b11;
+  padding: 0.8cqw;
+  width: 42%;
+  color: #c2d797;
+}
+.shelf {
+  background: url('/art/store.png') 100% top / 202% auto no-repeat;
+  border: 0.4cqw solid #11130d;
+}
+.shelf .bulb {
+  left: 53%;
+  width: 28%;
+  top: -4%;
+}
+.registry {
+  grid-template-columns: 69% 31%;
+  background-image: url('/art/terminal.png');
+  background-size: 100% 100%;
+}
+.glass {
+  position: absolute;
+  inset: 8% 32% 15% 6%;
+  background: #030604;
+  color: var(--screen);
+  padding: 1.1cqw 2.6cqw;
+  text-shadow: 0 0 0.55cqw #afeb8155;
+  font-size: 2.45cqw;
+}
+.glass:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(#0000 0 2px, #0002 2px 3px);
+}
+.glass h1 {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-color: #516143;
+}
+.records {
+  display: grid;
+  grid-template-columns: 64% 36%;
+  height: 72%;
+}
+.names {
+  overflow: auto;
+  scrollbar-color: #79885e #1e2719;
+  scrollbar-width: thin;
+  padding: 0.3cqw;
+}
+.names button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.3cqw 0.65cqw;
+  overflow-wrap: anywhere;
+  line-height: 1.1;
+}
+.names button:hover,
+.choices button:hover {
+  background: #313f2c;
+}
+.names [aria-pressed='true'],
+.names [aria-pressed='true']:hover {
+  background: #a5b789;
+  color: #141c11;
+  text-shadow: none;
+}
+.names [aria-pressed='true']:before {
+  content: '> ';
+}
+.records aside {
+  text-align: center;
+  font-size: 0.89em;
+}
+.records strong {
+  display: block;
+}
+.photo,
+.initial {
+  width: 11cqw;
+  height: 13cqw;
+  margin: 0 auto 0.5cqw;
+  filter: contrast(1.1);
+}
+.photo {
+  background: #10180e url('/art/portraits.png') no-repeat;
+  background-size: 400% 307.03125%; /* 1179 / 384 rows */
+}
+.photo.original {
+  background: url('/art/terminal.png') 54.8% 37.6% / 750% auto;
+}
+.initial {
+  display: grid;
+  place-items: center;
+  background: repeating-linear-gradient(45deg, #161f13 0 3px, #222d1b 3px 6px);
+  font-size: 3em;
+}
+.glass [role='status'] {
+  font-size: 0.9em;
+  color: #e3c88a;
+  margin-top: 0.4cqw;
+}
+.keys {
+  position: absolute;
+  inset: 18% 4.1% 46% 74%;
+  display: grid;
+  gap: 1.6cqw;
+  background: #0e100a;
+  padding: 0.7cqw 1cqw;
+}
+.keys .key {
+  height: 100%;
+  font-size: 2.55cqw;
+}
+.glass label {
+  display: grid;
+  grid-template-columns: 28% 72%;
+  align-items: center;
+  margin-bottom: 1.2cqw;
+}
+.glass input,
+.glass select {
+  color: #d5e7bb;
+  background: #162113;
+  border: 1px solid #617655;
+  padding: 0.34cqw 0.6cqw;
+  min-width: 0;
+  border-radius: 0;
+}
+.glass form p {
+  padding: 2cqw 0;
+  overflow-wrap: anywhere;
+}
+.choices {
+  justify-content: flex-start;
+  gap: 2.2cqw;
+  margin: 1.6cqw 0;
+}
+.choices button {
+  border: 1px dashed;
+  padding: 0.3cqw 1cqw;
+}
+.readouts a {
+  min-width: 0;
+  white-space: nowrap;
+}
+.readouts b {
+  font-size: 2.4cqw;
+}
+.readouts a:has([data-large]) {
+  font-size: 1.55cqw;
+}
+.readouts a [data-large] {
+  font-size: 1.85cqw;
+}
+.shelf {
+  background-size: 218% auto;
+}
+.glass {
+  bottom: 17%;
+}
+.records {
+  height: 69%;
+}
+.keys {
+  right: 3.3%;
+  bottom: 45%;
+  left: 73.3%;
+}
+
+/* The reader's plain briefing stays usable before the optional upgrade. */
+.view > main {
+  padding: 5cqw;
+  height: 100%;
+  overflow: auto;
+  color: var(--screen);
+}
+.view > main a {
+  text-decoration: underline;
+}
