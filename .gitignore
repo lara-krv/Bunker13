@@ -1,0 +1,6 @@
+node_modules/
+.next/
+bunker.sqlite*
+*.tsbuildinfo
+.env*
+next-env.d.ts

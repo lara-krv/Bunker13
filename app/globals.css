@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  max-width: 46rem;
+  background: #101c19;
+  color: #e6ecdc;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+nav { display: flex; gap: 1.5rem; border-bottom: 1px solid #577063; }
+a { color: #ffb389; padding-bottom: .8rem; }
+h1 { margin: 1rem 0 .6rem; }
+
+form, label { display: grid; gap: .45rem; }
+form { max-width: 19rem; }
+input, button, select {
+  font: inherit;
+  color: inherit;
+  background: #223b33;
+  border: 1px solid #759382;
+  padding: .4rem .7rem;
+}
+button { background: #ffc099; color: #162621; cursor: pointer; }
+button:disabled { opacity: .6; }
